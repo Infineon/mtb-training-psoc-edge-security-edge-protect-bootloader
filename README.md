@@ -61,5 +61,6 @@ This training includes a hands-on lab providing practical experience with Edge P
 ## History
 | Date       | Version | Description |
 |------------|---------|-------------|
+| 07/22/2026 | *B | Added support for KIT_PSE84_AI. |
 | 07/02/2026 | *A | Updated speaker notes and images. |
 | 02/14/2026 | ** | First public release |
